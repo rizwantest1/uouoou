@@ -1,0 +1,542 @@
+{
+    "v": "5.5.9",
+    "fr": 30,
+    "ip": 0,
+    "op": 150,
+    "w": 1920,
+    "h": 1080,
+    "nm": "Comp 1",
+    "ddd": 0,
+    "assets": [],
+    "layers": [
+        {
+            "ddd": 0,
+            "ind": 1,
+            "ty": 4,
+            "nm": "Pre-comp 1",
+            "sr": 1,
+            "ks": {
+                "o": {
+                    "a": 0,
+                    "k": 100,
+                    "ix": 11
+                },
+                "r": {
+                    "a": 0,
+                    "k": 0,
+                    "ix": 10
+                },
+                "p": {
+                    "a": 0,
+                    "k": [
+                        960,
+                        540,
+                        0
+                    ],
+                    "ix": 2
+                },
+                "a": {
+                    "a": 0,
+                    "k": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "ix": 1
+                },
+                "s": {
+                    "a": 0,
+                    "k": [
+                        100,
+                        100,
+                        100
+                    ],
+                    "ix": 6
+                }
+            },
+            "ao": 0,
+            "ip": 0,
+            "op": 150,
+            "st": 0,
+            "bm": 0,
+            "sr": 1,
+            "hasMask": true,
+            "masksProperties": [
+                {
+                    "inv": false,
+                    "nm": "Mask 1",
+                    "pt": {
+                        "a": 0,
+                        "k": {
+                            "i": [
+                                [
+                                    0,
+                                    0
+                                ],
+                                [
+                                    0,
+                                    0
+                                ],
+                                [
+                                    0,
+                                    0
+                                ],
+                                [
+                                    0,
+                                    0
+                                ]
+                            ],
+                            "o": [
+                                [
+                                    0,
+                                    0
+                                ],
+                                [
+                                    0,
+                                    0
+                                ],
+                                [
+                                    0,
+                                    0
+                                ],
+                                [
+                                    0,
+                                    0
+                                ]
+                            ],
+                            "v": [
+                                [
+                                    1920,
+                                    0
+                                ],
+                                [
+                                    1920,
+                                    1080
+                                ],
+                                [
+                                    0,
+                                    1080
+                                ],
+                                [
+                                    0,
+                                    0
+                                ]
+                            ],
+                            "c": true
+                        },
+                        "ix": 2
+                    },
+                    "o": {
+                        "a": 0,
+                        "k": 100,
+                        "ix": 3
+                    },
+                    "x": {
+                        "a": 0,
+                        "k": 0,
+                        "ix": 4
+                    },
+                    "mode": "a"
+                }
+            ],
+            "ef": [
+                {
+                    "ty": 28,
+                    "nm": "CC Particle World",
+                    "np": 33,
+                    "mn": "ADBE CC Particle World",
+                    "ix": 1,
+                    "en": 1,
+                    "ef": [
+                        {
+                            "ty": 5,
+                            "nm": "Birth Rate",
+                            "mn": "ADBE CC Particle World-0001",
+                            "ix": 1,
+                            "v": {
+                                "a": 1,
+                                "k": [
+                                    {
+                                        "i": {
+                                            "x": [
+                                                0.667
+                                            ],
+                                            "y": [
+                                                1
+                                            ]
+                                        },
+                                        "o": {
+                                            "x": [
+                                                0.333
+                                            ],
+                                            "y": [
+                                                0
+                                            ]
+                                        },
+                                        "t": 0,
+                                        "s": [
+                                            20
+                                        ]
+                                    },
+                                    {
+                                        "i": {
+                                            "x": [
+                                                0.667
+                                            ],
+                                            "y": [
+                                                1
+                                            ]
+                                        },
+                                        "o": {
+                                            "x": [
+                                                0.333
+                                            ],
+                                            "y": [
+                                                0
+                                            ]
+                                        },
+                                        "t": 30,
+                                        "s": [
+                                            0
+                                        ]
+                                    }
+                                ],
+                                "ix": 1
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Longevity (sec)",
+                            "mn": "ADBE CC Particle World-0002",
+                            "ix": 2,
+                            "v": {
+                                "a": 0,
+                                "k": 2,
+                                "ix": 2
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Producer",
+                            "mn": "ADBE CC Particle World-0003",
+                            "ix": 3,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 3
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Position X",
+                            "mn": "ADBE CC Particle World-0004",
+                            "ix": 4,
+                            "v": {
+                                "a": 0,
+                                "k": 0.5,
+                                "ix": 4
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Position Y",
+                            "mn": "ADBE CC Particle World-0005",
+                            "ix": 5,
+                            "v": {
+                                "a": 0,
+                                "k": -0.1,
+                                "ix": 5
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Position Z",
+                            "mn": "ADBE CC Particle World-0006",
+                            "ix": 6,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 6
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Radius X",
+                            "mn": "ADBE CC Particle World-0007",
+                            "ix": 7,
+                            "v": {
+                                "a": 0,
+                                "k": 0.5,
+                                "ix": 7
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Radius Y",
+                            "mn": "ADBE CC Particle World-0008",
+                            "ix": 8,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 8
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Radius Z",
+                            "mn": "ADBE CC Particle World-0009",
+                            "ix": 9,
+                            "v": {
+                                "a": 0,
+                                "k": 0.1,
+                                "ix": 9
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Physics",
+                            "mn": "ADBE CC Particle World-0010",
+                            "ix": 10,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 10
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Animation",
+                            "mn": "ADBE CC Particle World-0011",
+                            "ix": 11,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 11
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Velocity",
+                            "mn": "ADBE CC Particle World-0012",
+                            "ix": 12,
+                            "v": {
+                                "a": 0,
+                                "k": 1,
+                                "ix": 12
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Inherit Velocity %",
+                            "mn": "ADBE CC Particle World-0013",
+                            "ix": 13,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 13
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Gravity",
+                            "mn": "ADBE CC Particle World-0014",
+                            "ix": 14,
+                            "v": {
+                                "a": 0,
+                                "k": 0.1,
+                                "ix": 14
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Resistance",
+                            "mn": "ADBE CC Particle World-0015",
+                            "ix": 15,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 15
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Direction",
+                            "mn": "ADBE CC Particle World-0016",
+                            "ix": 16,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 16
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Extra",
+                            "mn": "ADBE CC Particle World-0017",
+                            "ix": 17,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 17
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Particle",
+                            "mn": "ADBE CC Particle World-0018",
+                            "ix": 18,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 18
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Particle Type",
+                            "mn": "ADBE CC Particle World-0019",
+                            "ix": 19,
+                            "v": {
+                                "a": 0,
+                                "k": 13,
+                                "ix": 19
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Birth Size",
+                            "mn": "ADBE CC Particle World-0020",
+                            "ix": 20,
+                            "v": {
+                                "a": 0,
+                                "k": 0.1,
+                                "ix": 20
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Death Size",
+                            "mn": "ADBE CC Particle World-0021",
+                            "ix": 21,
+                            "v": {
+                                "a": 0,
+                                "k": 0.1,
+                                "ix": 21
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Size Variation",
+                            "mn": "ADBE CC Particle World-0022",
+                            "ix": 22,
+                            "v": {
+                                "a": 0,
+                                "k": 100,
+                                "ix": 22
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Max Opacity",
+                            "mn": "ADBE CC Particle World-0023",
+                            "ix": 23,
+                            "v": {
+                                "a": 0,
+                                "k": 100,
+                                "ix": 23
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Opacity Map",
+                            "mn": "ADBE CC Particle World-0024",
+                            "ix": 24,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 24
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Color Map",
+                            "mn": "ADBE CC Particle World-0025",
+                            "ix": 25,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 25
+                            }
+                        },
+                        {
+                            "ty": 2,
+                            "nm": "Birth Color",
+                            "mn": "ADBE CC Particle World-0026",
+                            "ix": 26,
+                            "v": {
+                                "a": 0,
+                                "k": [
+                                    1,
+                                    1,
+                                    0,
+                                    1
+                                ],
+                                "ix": 26
+                            }
+                        },
+                        {
+                            "ty": 2,
+                            "nm": "Death Color",
+                            "mn": "ADBE CC Particle World-0027",
+                            "ix": 27,
+                            "v": {
+                                "a": 0,
+                                "k": [
+                                    1,
+                                    0,
+                                    0,
+                                    1
+                                ],
+                                "ix": 27
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Transfer Mode",
+                            "mn": "ADBE CC Particle World-0028",
+                            "ix": 28,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 28
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Extras",
+                            "mn": "ADBE CC Particle World-0029",
+                            "ix": 29,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 29
+                            }
+                        },
+                        {
+                            "ty": 5,
+                            "nm": "Random Seed",
+                            "mn": "ADBE CC Particle World-0030",
+                            "ix": 30,
+                            "v": {
+                                "a": 0,
+                                "k": 0,
+                                "ix": 30
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "markers": []
+}
